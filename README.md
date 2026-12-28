@@ -63,8 +63,3 @@ SiteMorph-AI/
 
 ---
 
-## Before Publishing
-
-Update the placeholder links in the **Contact** section of `index.html`:
-- Replace `mailto:your-email@example.com` with your real email.
-- Replace the GitHub and LinkedIn placeholder links with your real profile URLs.
