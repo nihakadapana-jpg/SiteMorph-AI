@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SiteMorph AI is an interactive frontend-only website customization studio. Switch templates, themes, colors, fonts, button styles, and preview across devices.">
+  <title>SiteMorph AI — Interactive Website Design Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessibility skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient background glow elements -->
+  <div class="bg-orb bg-orb-purple" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-cyan" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-indigo" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- 1. NAVBAR -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="SiteMorph AI Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <rect x="4" y="5" width="24" height="22" rx="6" stroke="currentColor" stroke-width="2.4"></rect>
+            <path d="M9 12H23" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+            <rect x="9" y="16" width="6" height="6" rx="1.5" fill="currentColor"></rect>
+            <path d="M18 17H23M18 21H21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="logo-text">SiteMorph <span class="gradient-text">AI</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#templates" class="nav-link">Templates</a>
+        <a href="#studio" class="nav-link">Design Studio</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Frontend-Only Design Playground
+          </p>
+          <h1 class="hero-title">
+            Your Vision.<br>
+            Your Website.<br>
+            <span class="gradient-text">Your Rules.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Customize beautiful website designs and preview your ideas instantly.
+          </p>
+          <div class="hero-actions">
+            <a href="#studio" class="btn btn-primary">
+              <span>Launch Studio</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#templates" class="btn btn-secondary">Explore Templates</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Studio capabilities">
+            <li class="hero-chip"><span class="chip-dot" aria-hidden="true"></span>3 Templates</li>
+            <li class="hero-chip"><span class="chip-dot" aria-hidden="true"></span>4 Themes</li>
+            <li class="hero-chip"><span class="chip-dot" aria-hidden="true"></span>Device Previews</li>
+            <li class="hero-chip"><span class="chip-dot" aria-hidden="true"></span>Local Save</li>
+          </ul>
+          <p class="hero-note">
+            Note: SiteMorph AI is a frontend-only interactive studio built with pure HTML, CSS, and vanilla JavaScript — no AI APIs or backend required.
+          </p>
+        </div>
+
+        <!-- Decorative product preview card built purely with HTML & CSS -->
+        <div class="hero-visual" aria-label="Preview illustration of the SiteMorph AI studio interface">
+          <div class="hero-window glass-card">
+            <div class="window-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-url">sitemorph.studio/preview</span>
+              <span class="window-pill">
+                <span class="live-dot" aria-hidden="true"></span>
+                Live
+              </span>
+            </div>
+            <div class="hero-mockup-body">
+              <aside class="hero-mock-sidebar" aria-hidden="true">
+                <div class="mock-label">Theme</div>
+                <div class="mock-chip-row">
+                  <span class="mock-chip active"></span>
+                  <span class="mock-chip"></span>
+                  <span class="mock-chip"></span>
+                </div>
+                <div class="mock-label">Accent</div>
+                <div class="mock-swatch-row">
+                  <span class="mock-swatch swatch-purple is-selected"></span>
+                  <span class="mock-swatch swatch-cyan"></span>
+                  <span class="mock-swatch swatch-rose"></span>
+                  <span class="mock-swatch swatch-amber"></span>
+                </div>
+                <div class="mock-label">Typography</div>
+                <div class="mock-bar wide"></div>
+                <div class="mock-bar mid"></div>
+                <div class="mock-label">Buttons</div>
+                <div class="mock-btn-sample"></div>
+                <div class="mock-device-row">
+                  <span class="mock-device active"></span>
+                  <span class="mock-device"></span>
+                  <span class="mock-device"></span>
+                </div>
+              </aside>
+              <div class="hero-mock-canvas" aria-hidden="true">
+                <div class="mock-canvas-nav">
+                  <span class="mock-brand"></span>
+                  <div class="mock-nav-pills">
+                    <span class="mock-nav-item"></span>
+                    <span class="mock-nav-item"></span>
+                    <span class="mock-nav-pill"></span>
+                  </div>
+                </div>
+                <div class="mock-canvas-hero">
+                  <span class="mock-kicker"></span>
+                  <span class="mock-heading"></span>
+                  <span class="mock-heading short"></span>
+                  <div class="mock-cta-row">
+                    <span class="mock-cta"></span>
+                    <span class="mock-cta ghost"></span>
+                  </div>
+                </div>
+                <div class="mock-canvas-cards">
+                  <div class="mock-mini-card">
+                    <span class="mock-mini-dot"></span>
+                    <span class="mock-mini-line"></span>
+                  </div>
+                  <div class="mock-mini-card">
+                    <span class="mock-mini-dot cyan"></span>
+                    <span class="mock-mini-line"></span>
+                  </div>
+                  <div class="mock-mini-card">
+                    <span class="mock-mini-dot amber"></span>
+                    <span class="mock-mini-line"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-top glass-card" aria-hidden="true">
+            <span class="badge-dot cyan"></span>
+            <span>Instant Live Updates</span>
+          </div>
+          <div class="floating-badge badge-bottom glass-card" aria-hidden="true">
+            <span class="badge-dot purple"></span>
+            <span>3 Templates &bull; 4 Themes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Features</p>
+          <h2>Everything you need to shape your site</h2>
+          <p class="section-desc">
+            Experiment with core UI decisions in real time before writing a single line of production code.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+              </svg>
+            </div>
+            <h3>Live Preview</h3>
+            <p>Watch your template transform the moment you change a theme, color, font, or button style.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </div>
+            <h3>Theme Customization</h3>
+            <p>Switch cleanly between Light, Dark, Luxury, and Minimal palettes with one click.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13.5" cy="6.5" r="0.5" fill="currentColor"></circle>
+                <circle cx="17.5" cy="10.5" r="0.5" fill="currentColor"></circle>
+                <circle cx="8.5" cy="7.5" r="0.5" fill="currentColor"></circle>
+                <circle cx="6.5" cy="12.5" r="0.5" fill="currentColor"></circle>
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-4.9-4.5-8.6-10-8.6Z"></path>
+              </svg>
+            </div>
+            <h3>Color Picker</h3>
+            <p>Dial in any brand accent color using the native HTML color picker and see its hex code live.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 7 4 4 20 4 20 7"></polyline>
+                <line x1="9" y1="20" x2="15" y2="20"></line>
+                <line x1="12" y1="4" x2="12" y2="20"></line>
+              </svg>
+            </div>
+            <h3>Typography Controls</h3>
+            <p>Compare Sans Serif, Serif, and Monospace pairings to match your brand personality.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="14" height="10" rx="2"></rect>
+                <rect x="15" y="10" width="6" height="10" rx="1"></rect>
+                <path d="M7 18h4"></path>
+              </svg>
+            </div>
+            <h3>Responsive Preview</h3>
+            <p>Toggle between Desktop, Tablet, and Mobile frames to check how your layout adapts.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </div>
+            <h3>Design Summary</h3>
+            <p>Generate, save to browser storage, and copy a clean summary of your chosen style specs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEMPLATE GALLERY -->
+    <section class="templates section" id="templates">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Template Gallery</p>
+          <h2>Three distinct starting points</h2>
+          <p class="section-desc">
+            Pick a layout below to jump straight into the Design Studio with that template loaded.
+          </p>
+        </div>
+
+        <div class="templates-grid">
+          <!-- Template A: Restaurant -->
+          <article class="template-card glass-card">
+            <div class="template-thumb thumb-restaurant" aria-hidden="true">
+              <div class="thumb-header">
+                <span class="thumb-brand">Saffron &amp; Ember</span>
+                <span class="thumb-nav">Menu &bull; Reserve</span>
+              </div>
+              <div class="thumb-hero">
+                <span class="thumb-kicker">Wood-Fired Bistro</span>
+                <strong>Seasonal flavors, crafted daily.</strong>
+                <span class="thumb-btn">Book a Table</span>
+              </div>
+              <div class="thumb-decor thumb-decor-restaurant"></div>
+              <div class="thumb-row">
+                <div class="thumb-box">
+                  <span class="thumb-box-title">Herb Pasta</span>
+                  <span class="thumb-box-meta">$24</span>
+                </div>
+                <div class="thumb-box">
+                  <span class="thumb-box-title">Fig Tart</span>
+                  <span class="thumb-box-meta">$12</span>
+                </div>
+              </div>
+            </div>
+            <div class="template-info">
+              <span class="template-badge">Restaurant</span>
+              <h3>Saffron &amp; Ember</h3>
+              <p>Warm editorial layout crafted for bistros, cafes, and modern dining brands with featured dishes and reservations.</p>
+              <button type="button" class="btn btn-outline template-select-btn" data-select-template="restaurant">
+                Customize Restaurant
+              </button>
+            </div>
+          </article>
+
+          <!-- Template B: Gym -->
+          <article class="template-card glass-card">
+            <div class="template-thumb thumb-gym" aria-hidden="true">
+              <div class="thumb-header">
+                <span class="thumb-brand">APEX PULSE</span>
+                <span class="thumb-nav">Classes &bull; Join</span>
+              </div>
+              <div class="thumb-hero">
+                <span class="thumb-kicker">Strength &amp; Conditioning</span>
+                <strong>TRAIN HARD. MOVE BETTER.</strong>
+                <span class="thumb-btn">Start Free Trial</span>
+              </div>
+              <div class="thumb-stats">
+                <span>24/7 Access</span>
+                <span>18+ Classes</span>
+                <span>Pro Coaches</span>
+              </div>
+              <div class="thumb-row">
+                <div class="thumb-box">
+                  <span class="thumb-box-title">HIIT Burn</span>
+                  <span class="thumb-box-meta">45 min</span>
+                </div>
+                <div class="thumb-box">
+                  <span class="thumb-box-title">Power Lift</span>
+                  <span class="thumb-box-meta">60 min</span>
+                </div>
+              </div>
+            </div>
+            <div class="template-info">
+              <span class="template-badge">Gym</span>
+              <h3>Apex Pulse Fitness</h3>
+              <p>High-contrast athletic template featuring bold headlines, training programs, stats, and trial sign-up actions.</p>
+              <button type="button" class="btn btn-outline template-select-btn" data-select-template="gym">
+                Customize Gym
+              </button>
+            </div>
+          </article>
+
+          <!-- Template C: Creative Agency -->
+          <article class="template-card glass-card">
+            <div class="template-thumb thumb-agency" aria-hidden="true">
+              <div class="thumb-header">
+                <span class="thumb-brand">Studio Vektor</span>
+                <span class="thumb-nav">Work &bull; Studio</span>
+              </div>
+              <div class="thumb-hero">
+                <span class="thumb-kicker">Digital Product Studio</span>
+                <strong>Designing brands that stand out.</strong>
+                <span class="thumb-btn">View Case Studies</span>
+              </div>
+              <div class="thumb-decor thumb-decor-agency"></div>
+              <div class="thumb-row">
+                <div class="thumb-box">
+                  <span class="thumb-box-title">Nova Pay</span>
+                  <span class="thumb-box-meta">Brand UI</span>
+                </div>
+                <div class="thumb-box">
+                  <span class="thumb-box-title">Loom Audio</span>
+                  <span class="thumb-box-meta">Web App</span>
+                </div>
+              </div>
+            </div>
+            <div class="template-info">
+              <span class="template-badge">Agency</span>
+              <h3>Studio Vektor</h3>
+              <p>Clean portfolio layout made for creative studios, freelancers, and product designers showcasing selected work.</p>
+              <button type="button" class="btn btn-outline template-select-btn" data-select-template="agency">
+                Customize Agency
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE DESIGN STUDIO -->
+    <section class="studio section" id="studio">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Interactive Design Studio</p>
+          <h2>Morph your layout in real time</h2>
+          <p class="section-desc">
+            Adjust any control on the left and watch the live preview on the right update immediately.
+          </p>
+        </div>
+
+        <div class="studio-layout">
+          <!-- LEFT SIDE: Customization Controls -->
+          <aside class="studio-controls glass-card" aria-label="Website customization controls">
+            <div class="controls-header">
+              <div>
+                <h3>Design Studio</h3>
+                <span class="saved-indicator" id="savedStatus" aria-live="polite">Default settings</span>
+              </div>
+              <div class="history-btns" role="group" aria-label="Undo and redo actions">
+                <button type="button" id="undoBtn" class="icon-btn" title="Undo last change" aria-label="Undo" disabled>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 14 4 9l5-5"></path>
+                    <path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"></path>
+                  </svg>
+                </button>
+                <button type="button" id="redoBtn" class="icon-btn" title="Redo change" aria-label="Redo" disabled>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 14 5-5-5-5"></path>
+                    <path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- A. Select Template -->
+            <div class="control-group">
+              <label for="templateSelect" class="control-label">A. Select Template</label>
+              <select id="templateSelect" class="control-select">
+                <option value="restaurant">Restaurant — Saffron &amp; Ember</option>
+                <option value="gym">Gym — Apex Pulse Fitness</option>
+                <option value="agency">Agency — Studio Vektor</option>
+              </select>
+            </div>
+
+            <!-- B. Select Theme -->
+            <div class="control-group">
+              <label class="control-label" id="themeGroupLabel">B. Select Theme</label>
+              <div class="option-grid option-grid-4" role="group" aria-labelledby="themeGroupLabel">
+                <button type="button" class="option-btn" data-theme="light" aria-pressed="false">
+                  <span class="theme-dot theme-dot-light" aria-hidden="true"></span>Light
+                </button>
+                <button type="button" class="option-btn active" data-theme="dark" aria-pressed="true">
+                  <span class="theme-dot theme-dot-dark" aria-hidden="true"></span>Dark
+                </button>
+                <button type="button" class="option-btn" data-theme="luxury" aria-pressed="false">
+                  <span class="theme-dot theme-dot-luxury" aria-hidden="true"></span>Luxury
+                </button>
+                <button type="button" class="option-btn" data-theme="minimal" aria-pressed="false">
+                  <span class="theme-dot theme-dot-minimal" aria-hidden="true"></span>Minimal
+                </button>
+              </div>
+            </div>
+
+            <!-- C. Choose Primary Color -->
+            <div class="control-group">
+              <label for="primaryColorInput" class="control-label">C. Primary Color</label>
+              <div class="color-control-row">
+                <div class="color-picker-wrap">
+                  <input type="color" id="primaryColorInput" class="color-input" value="#8b5cf6" aria-label="Choose primary accent color">
+                  <span class="color-hex" id="colorHexValue">#8B5CF6</span>
+                </div>
+                <div class="preset-swatches" role="group" aria-label="Quick color presets">
+                  <button type="button" class="swatch-btn" data-color="#8b5cf6" style="background-color: #8b5cf6;" aria-label="Set color to purple"></button>
+                  <button type="button" class="swatch-btn" data-color="#06b6d4" style="background-color: #06b6d4;" aria-label="Set color to cyan"></button>
+                  <button type="button" class="swatch-btn" data-color="#f97316" style="background-color: #f97316;" aria-label="Set color to orange"></button>
+                  <button type="button" class="swatch-btn" data-color="#10b981" style="background-color: #10b981;" aria-label="Set color to emerald"></button>
+                  <button type="button" class="swatch-btn" data-color="#e11d48" style="background-color: #e11d48;" aria-label="Set color to rose"></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- D. Change Font Style -->
+            <div class="control-group">
+              <label for="fontSelect" class="control-label">D. Font Style</label>
+              <select id="fontSelect" class="control-select">
+                <option value="sans">Sans Serif (Modern &amp; Clean)</option>
+                <option value="serif">Serif (Classic &amp; Editorial)</option>
+                <option value="mono">Monospace (Technical &amp; Sharp)</option>
+              </select>
+            </div>
+
+            <!-- E. Change Button Style -->
+            <div class="control-group">
+              <label class="control-label" id="buttonStyleLabel">E. Button Style</label>
+              <div class="option-grid option-grid-3" role="group" aria-labelledby="buttonStyleLabel">
+                <button type="button" class="option-btn active" data-btn-style="rounded" aria-pressed="true">Rounded</button>
+                <button type="button" class="option-btn" data-btn-style="square" aria-pressed="false">Square</button>
+                <button type="button" class="option-btn" data-btn-style="pill" aria-pressed="false">Pill</button>
+              </div>
+            </div>
+
+            <!-- F. Device Preview -->
+            <div class="control-group">
+              <label class="control-label" id="devicePreviewLabel">F. Device Preview</label>
+              <div class="option-grid option-grid-3" role="group" aria-labelledby="devicePreviewLabel">
+                <button type="button" class="option-btn active" data-device="desktop" aria-pressed="true">Desktop</button>
+                <button type="button" class="option-btn" data-device="tablet" aria-pressed="false">Tablet</button>
+                <button type="button" class="option-btn" data-device="mobile" aria-pressed="false">Mobile</button>
+              </div>
+            </div>
+
+            <!-- G. Edit Text Content (Collapsible to keep studio tidy) -->
+            <details class="control-drawer" open>
+              <summary class="drawer-summary">G. Edit Website Text</summary>
+              <div class="drawer-body">
+                <div class="control-group">
+                  <label for="brandInput" class="control-label">Brand Name</label>
+                  <input type="text" id="brandInput" class="control-input" maxlength="40" placeholder="Enter brand name">
+                </div>
+                <div class="control-group">
+                  <label for="kickerInput" class="control-label">Small Label (Kicker)</label>
+                  <input type="text" id="kickerInput" class="control-input" maxlength="40" placeholder="Short eyebrow label">
+                </div>
+                <div class="control-group">
+                  <label for="headlineInput" class="control-label">Main Headline</label>
+                  <input type="text" id="headlineInput" class="control-input" maxlength="90" placeholder="Enter main headline">
+                </div>
+                <div class="control-group">
+                  <label for="descriptionInput" class="control-label">Hero Description</label>
+                  <textarea id="descriptionInput" class="control-input control-textarea" rows="2" maxlength="200" placeholder="Short description for your hero"></textarea>
+                </div>
+                <div class="control-row-2">
+                  <div class="control-group">
+                    <label for="primaryBtnInput" class="control-label">Primary Button</label>
+                    <input type="text" id="primaryBtnInput" class="control-input" maxlength="28" placeholder="Button text">
+                  </div>
+                  <div class="control-group">
+                    <label for="secondaryBtnInput" class="control-label">Secondary Button</label>
+                    <input type="text" id="secondaryBtnInput" class="control-input" maxlength="28" placeholder="Button text">
+                  </div>
+                </div>
+                <div class="control-group">
+                  <label for="sectionTitleInput" class="control-label">Cards Section Title</label>
+                  <input type="text" id="sectionTitleInput" class="control-input" maxlength="50" placeholder="Section heading">
+                </div>
+                <div class="control-group">
+                  <label for="footerInput" class="control-label">Footer Text</label>
+                  <input type="text" id="footerInput" class="control-input" maxlength="90" placeholder="Address, email, or hours">
+                </div>
+              </div>
+            </details>
+
+            <!-- H. Hero Image Upload -->
+            <details class="control-drawer">
+              <summary class="drawer-summary">H. Hero Image</summary>
+              <div class="drawer-body">
+                <div class="control-group">
+                  <label for="heroImageInput" class="control-label">Upload Image (Optional)</label>
+                  <input type="file" id="heroImageInput" class="control-file" accept="image/*">
+                  <p class="control-hint">Embedded directly inside your exported <code>index.html</code> so it works offline. Best under 1 MB.</p>
+                </div>
+                <div id="heroImageStatus" class="image-status hidden">
+                  <img id="heroImageThumb" class="image-thumb" alt="Selected hero image preview">
+                  <button type="button" id="removeImageBtn" class="btn btn-secondary btn-xs">Remove Image</button>
+                </div>
+              </div>
+            </details>
+
+            <!-- I. Layout & Visible Sections -->
+            <details class="control-drawer">
+              <summary class="drawer-summary">I. Layout &amp; Visible Sections</summary>
+              <div class="drawer-body">
+                <div class="control-group">
+                  <label class="control-label" id="heroAlignLabel">Hero Alignment</label>
+                  <div class="option-grid option-grid-2" role="group" aria-labelledby="heroAlignLabel">
+                    <button type="button" class="option-btn" data-hero-align="left" aria-pressed="false">Left</button>
+                    <button type="button" class="option-btn active" data-hero-align="center" aria-pressed="true">Center</button>
+                  </div>
+                </div>
+                <div class="control-group">
+                  <label class="control-label" id="cardColumnsLabel">Cards Layout</label>
+                  <div class="option-grid option-grid-2" role="group" aria-labelledby="cardColumnsLabel">
+                    <button type="button" class="option-btn active" data-card-cols="3" aria-pressed="true">3 Columns</button>
+                    <button type="button" class="option-btn" data-card-cols="2" aria-pressed="false">2 Columns</button>
+                  </div>
+                </div>
+                <div class="control-group">
+                  <span class="control-label">Visible Sections</span>
+                  <label class="toggle-row">
+                    <input type="checkbox" id="toggleHighlights" checked>
+                    <span>Show Highlights Bar</span>
+                  </label>
+                  <label class="toggle-row">
+                    <input type="checkbox" id="toggleCards" checked>
+                    <span>Show Featured Cards</span>
+                  </label>
+                  <label class="toggle-row">
+                    <input type="checkbox" id="toggleFooter" checked>
+                    <span>Show Footer</span>
+                  </label>
+                </div>
+              </div>
+            </details>
+
+            <!-- J. Save Project & My Designs -->
+            <details class="control-drawer">
+              <summary class="drawer-summary">J. Save Project &amp; My Designs</summary>
+              <div class="drawer-body">
+                <div class="control-group">
+                  <label for="projectNameInput" class="control-label">Project Name</label>
+                  <div class="save-project-row">
+                    <input type="text" id="projectNameInput" class="control-input" maxlength="40" placeholder="e.g. My Bistro Site">
+                    <button type="button" id="saveProjectBtn" class="btn btn-primary btn-xs">Save Project</button>
+                  </div>
+                </div>
+                <div id="myDesignsList" class="my-designs-list" aria-live="polite">
+                  <!-- Saved projects rendered by script.js -->
+                </div>
+              </div>
+            </details>
+
+            <!-- Primary Download Button -->
+            <button type="button" id="downloadWebsiteBtn" class="btn btn-download">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download My Website</span>
+            </button>
+
+            <!-- Quick Save & Reset -->
+            <div class="control-actions">
+              <button type="button" id="saveDesignBtn" class="btn btn-secondary btn-sm">Quick Save</button>
+              <button type="button" id="resetDesignBtn" class="btn btn-secondary btn-sm">Reset Design</button>
+            </div>
+
+            <!-- Design Summary -->
+            <div class="summary-panel">
+              <div class="summary-header">
+                <h4>Design Summary</h4>
+                <div class="summary-actions">
+                  <button type="button" id="generateSummaryBtn" class="btn btn-outline btn-xs">Generate Summary</button>
+                  <button type="button" id="copySummaryBtn" class="btn btn-secondary btn-xs">Copy Summary</button>
+                </div>
+              </div>
+              <pre id="designSummaryOutput" class="summary-output" aria-live="polite"></pre>
+            </div>
+          </aside>
+
+          <!-- RIGHT SIDE: Live Website Preview -->
+          <div class="studio-preview-panel glass-card">
+            <div class="preview-toolbar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="preview-url" id="previewUrl">https://saffron-ember.example</div>
+              <div class="preview-toolbar-actions">
+                <span class="preview-device-badge" id="previewDeviceLabel">Desktop</span>
+                <button type="button" id="toolbarDownloadBtn" class="btn btn-primary btn-xs">Download My Website</button>
+              </div>
+            </div>
+
+            <div class="preview-stage">
+              <div
+                id="previewFrame"
+                class="preview-frame device-desktop theme-dark font-sans btn-style-rounded template-restaurant"
+                aria-label="Live customized website preview"
+              >
+                <!-- Content is rendered dynamically by script.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW IT WORKS -->
+    <section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">How It Works</p>
+          <h2>From blank idea to design spec in three steps</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card glass-card">
+            <span class="step-number">01</span>
+            <h3>Choose a template</h3>
+            <p>Start with a Restaurant, Gym, or Creative Agency layout tailored with realistic placeholder sections.</p>
+          </article>
+
+          <article class="step-card glass-card">
+            <span class="step-number">02</span>
+            <h3>Customize the appearance</h3>
+            <p>Pick a theme, choose a brand accent color, swap font families, and adjust the button shape.</p>
+          </article>
+
+          <article class="step-card glass-card">
+            <span class="step-number">03</span>
+            <h3>Preview the result</h3>
+            <p>Test your design in Desktop, Tablet, or Mobile mode, save it locally, and copy the summary.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card glass-card">
+          <p class="section-tag">Contact</p>
+          <h2>Let's Build Something Amazing.</h2>
+          <p class="section-desc">
+            Interested in collaborating, discussing a frontend internship, or starting a website project? Reach out below.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:your-email@example.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+              <span>Email Me</span>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>GitHub Placeholder</span>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn Placeholder</span>
+            </a>
+          </div>
+          <p class="contact-note">
+            Placeholder links — replace with your real email address, GitHub profile URL, and LinkedIn profile URL before publishing.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer" aria-label="SiteMorph AI footer">
+    <!-- Decorative floating shapes (pure CSS, aria-hidden) -->
+    <div class="footer-glow footer-glow-purple" aria-hidden="true"></div>
+    <div class="footer-glow footer-glow-cyan" aria-hidden="true"></div>
+    <span class="footer-shape footer-shape-ring" aria-hidden="true"></span>
+    <span class="footer-shape footer-shape-orb" aria-hidden="true"></span>
+    <span class="footer-shape footer-shape-diamond" aria-hidden="true"></span>
+
+    <div class="container footer-container">
+      <!-- Call-to-Action Glass Card -->
+      <div class="footer-cta-card">
+        <div class="footer-cta-content">
+          <span class="footer-eyebrow">Create Without Limits</span>
+          <h2 class="footer-cta-title">Your Next Big Idea Starts Here.</h2>
+          <p class="footer-cta-desc">Design, customize, and bring your creative vision to life.</p>
+        </div>
+        <div class="footer-cta-actions">
+          <a href="#studio" class="btn footer-btn-primary">
+            <span>Start Creating</span>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#templates" class="btn footer-btn-secondary">Explore Templates</a>
+        </div>
+      </div>
+
+      <!-- Brand & Quick Links Grid -->
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" aria-label="SiteMorph AI Home">
+            <span class="footer-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+                <rect x="4" y="5" width="24" height="22" rx="6" stroke="currentColor" stroke-width="2.4"></rect>
+                <path d="M9 12H23" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+                <rect x="9" y="16" width="6" height="6" rx="1.5" fill="currentColor"></rect>
+                <path d="M18 17H23M18 21H21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="footer-brand-name">SiteMorph <span class="footer-brand-ai">AI</span></span>
+          </a>
+          <p class="footer-tagline">Your imagination deserves a beautiful website.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer quick links">
+          <h3 class="footer-nav-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#templates">Templates</a></li>
+            <li><a href="#studio">Design Studio</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="footer-credit">Made for creators, dreamers &amp; builders.</p>
+        <p class="footer-copy">&copy; SiteMorph AI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Export / Download Website Modal -->
+  <div id="exportModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <div>
+          <p class="section-tag modal-tag">Ready to Export</p>
+          <h3 id="exportModalTitle">Download Your Standalone Website</h3>
+          <p class="modal-sub">Put all three files in the same folder, then double-click <code>index.html</code> to open your site anywhere.</p>
+        </div>
+        <button type="button" id="closeExportModalBtn" class="icon-btn" aria-label="Close download dialog">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="export-actions-grid">
+        <button type="button" id="downloadAllBtn" class="btn btn-download export-all-btn">
+          Download All 3 Files (HTML + CSS + JS)
+        </button>
+        <button type="button" id="downloadHtmlBtn" class="btn btn-secondary btn-sm">Download index.html</button>
+        <button type="button" id="downloadCssBtn" class="btn btn-secondary btn-sm">Download style.css</button>
+        <button type="button" id="downloadJsBtn" class="btn btn-secondary btn-sm">Download script.js</button>
+      </div>
+
+      <p class="export-tip">
+        Tip: If your browser blocks multiple automatic downloads, click each individual button above. Your exported files do not include the SiteMorph editor.
+      </p>
+
+      <div class="code-preview-tabs" role="tablist" aria-label="Preview exported source files">
+        <button type="button" class="code-tab active" data-export-tab="html" role="tab" aria-selected="true">index.html</button>
+        <button type="button" class="code-tab" data-export-tab="css" role="tab" aria-selected="false">style.css</button>
+        <button type="button" class="code-tab" data-export-tab="js" role="tab" aria-selected="false">script.js</button>
+      </div>
+      <pre id="exportCodePreview" class="export-code-box"></pre>
+    </div>
+  </div>
+
+  <!-- Toast notification for Save / Reset / Copy / Template / Export actions -->
+  <div id="toastMessage" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
