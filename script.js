@@ -1554,3 +1554,4 @@ for (let i = 0; i < exportTabButtons.length; i++) {
 loadSavedDesign();
 renderMyDesigns();
 applyDesign();
+script.js
